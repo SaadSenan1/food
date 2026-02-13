@@ -1,0 +1,139 @@
+* {
+  font-family: 'Cairo', sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  direction: rtl;
+  background: #fff;
+}
+
+:root {
+  --primary: #e10600;
+  --light-red: #fff2f2;
+  --dark: #111;
+}
+
+button {
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+.section {
+  padding: 70px 30px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+/* ===== Header ===== */
+
+.main-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 25px;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.logo {
+  color: #b80000;
+  font-weight: bold;
+}
+
+/* ===== Hamburger ===== */
+
+.hamburger {
+  width: 30px;
+  height: 22px;
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.hamburger span {
+  height: 3px;
+  width: 100%;
+  background: #b80000;
+  border-radius: 3px;
+  transition: 0.3s ease;
+}
+
+/* Animation to X */
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* ===== Overlay ===== */
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(2px);
+  z-index: 90;
+}
+
+/* ===== Side Menu ===== */
+
+.side-menu {
+  position: fixed;
+  top: 0;
+  right: -260px;
+  width: 260px;
+  height: 100vh;
+  background: linear-gradient(180deg, #b80000, #7a0000);
+  padding: 80px 25px;
+  transition: 0.35s ease;
+  z-index: 100;
+  box-shadow: -5px 0 25px rgba(0,0,0,0.2);
+}
+
+.side-menu.open {
+  right: 0;
+}
+
+.side-menu ul {
+  list-style: none;
+  padding: 0;
+}
+
+.side-menu li {
+  margin-bottom: 20px;
+}
+
+.side-menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  display: block;
+  padding: 8px 0;
+  transition: 0.3s ease;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.side-menu a:hover {
+  padding-right: 10px;
+  color: #ffdede;
+}
